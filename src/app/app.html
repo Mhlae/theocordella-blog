@@ -25,9 +25,14 @@
             [attr.aria-label]="
               copy[option === 'pt' ? 'portuguese' : option === 'en' ? 'english' : 'spanish']
             "
+            [attr.title]="
+              copy[option === 'pt' ? 'portuguese' : option === 'en' ? 'english' : 'spanish']
+            "
             (click)="setLanguage(option)"
           >
-            {{ option }}
+            <span class="language-flag" aria-hidden="true">
+              {{ option === 'pt' ? '🇧🇷' : option === 'en' ? '🇺🇸' : '🇪🇸' }}
+            </span>
           </button>
         }
       </div>

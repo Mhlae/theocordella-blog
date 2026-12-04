@@ -39,6 +39,10 @@ describe('Portfolio routes and shared layout', () => {
     expect(compiled.querySelector('.brand')?.textContent?.trim()).toBe('Théo Cordella');
     expect(compiled.querySelector('.back-home')?.classList).toContain('home-active');
     expect(compiled.querySelector('.back-home')?.getAttribute('aria-hidden')).toBe('true');
+    expect(compiled.querySelectorAll('.language-switcher button')).toHaveLength(3);
+    expect(compiled.querySelectorAll('.language-flag')[0]?.textContent?.trim()).toBe('🇧🇷');
+    expect(compiled.querySelectorAll('.language-flag')[1]?.textContent?.trim()).toBe('🇺🇸');
+    expect(compiled.querySelectorAll('.language-flag')[2]?.textContent?.trim()).toBe('🇪🇸');
     expect(compiled.querySelectorAll('.orbit-button')).toHaveLength(4);
     expect(document.title).toBe('Théo Cordella');
   });
@@ -52,7 +56,7 @@ describe('Portfolio routes and shared layout', () => {
 
     const compiled = fixture.nativeElement as HTMLElement;
     const cards = compiled.querySelectorAll('.projects-page .project-card');
-    expect(cards).toHaveLength(6);
+    expect(cards).toHaveLength(8);
     expect(compiled.querySelector('.back-home')?.getAttribute('href')).toBe('/home');
     expect(compiled.querySelector('.project-architecture h2')?.textContent).toContain(
       'Arquitetura com propósito',
@@ -64,12 +68,16 @@ describe('Portfolio routes and shared layout', () => {
     expect(compiled.textContent).not.toContain('Orquestração');
     expect(compiled.textContent).not.toContain('Fundação');
     expect(cards[0].classList).toContain('project-card-primary');
-    expect(cards[0].textContent).toContain('Portfólio Pessoal');
-    expect(cards[1].textContent).toContain('To-Do List Full Stack');
+    expect(cards[0].textContent).toContain('A.R.A. — Assistente de IA');
+    expect(cards[1].textContent).toContain('Sistema para Escola de Taekwondo');
+    expect(cards[2].textContent).toContain('Portfólio Pessoal');
+    expect(cards[2].textContent).toContain('Este site');
     expect(cards[3].textContent).toContain('Shirley Semijoias');
     expect(cards[4].textContent).toContain('OnyxStack');
-    expect(cards[5].textContent).toContain('Nextcloud em Docker (HomeLab)');
-    expect(cards[5].querySelector('a')).toBeNull();
+    expect(cards[5].textContent).toContain('To-Do List Full Stack');
+    expect(cards[6].textContent).toContain('Sistema de Cadastro de Clientes');
+    expect(cards[7].textContent).toContain('Nextcloud em Docker (HomeLab)');
+    expect(cards[7].querySelector('a')).toBeNull();
     for (const link of compiled.querySelectorAll('.projects-page .project-card a')) {
       expect(link.getAttribute('target')).toBe('_blank');
       expect(link.getAttribute('rel')).toBe('noopener');
