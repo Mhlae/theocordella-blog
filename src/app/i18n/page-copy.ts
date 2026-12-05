@@ -23,7 +23,7 @@ export const pageCopy = {
     projects: {
       title: 'Projetos',
       label: 'Projetos e experiências',
-      categories: ['PORTFÓLIO', 'FULL-STACK', 'FULL-STACK', 'SITE', 'PLATAFORMA', 'HOMELAB'],
+      categories: ['PORTFÓLIO', 'FULL-STACK', 'FULL-STACK', 'SITE', 'PLATAFORMA', 'HOMELAB', 'SISTEMA WEB', 'IA'],
       names: [
         'Portfólio Pessoal',
         'To-Do List Full Stack',
@@ -31,6 +31,8 @@ export const pageCopy = {
         'Shirley Semijoias',
         'OnyxStack',
         'Nextcloud em Docker (HomeLab)',
+        'Sistema para Escola de Taekwondo',
+        'A.R.A. — Assistente de IA',
       ],
       descriptions: [
         'Site profissional com projetos, trajetória e oportunidades, desenvolvido e publicado.',
@@ -39,9 +41,12 @@ export const pageCopy = {
         'Site de catálogo e presença digital para uma marca de semijoias, publicado na Vercel.',
         'Plataforma web criada para apresentar uma experiência de software.',
         'Serviço auto-hospedado em contêiner, com volume para persistência de dados e acesso pela rede local.',
+        'Sistema web para visitantes de uma escola real de taekwondo, com informações sobre a academia, horários e cadastro de aula experimental por WhatsApp.',
+        'Assistente de raciocínio adaptativo — IA brasileira gratuita e pessoal, desenvolvida em equipe multidisciplinar com Scrum e Git/GitHub.',
       ],
       viewGithub: 'Ver no GitHub',
       visitSite: 'Visitar site',
+      currentSite: 'Este site · você está aqui',
       architectureTitle: 'Arquitetura com propósito.',
       architectureText: 'Aplicações, orquestração e infraestrutura formam uma base confiável.',
       architectureMore: 'Conheça mais',
@@ -197,7 +202,7 @@ export const pageCopy = {
     projects: {
       title: 'Projects',
       label: 'Projects and experience',
-      categories: ['PORTFOLIO', 'FULL-STACK', 'FULL-STACK', 'WEBSITE', 'PLATFORM', 'HOMELAB'],
+      categories: ['PORTFOLIO', 'FULL-STACK', 'FULL-STACK', 'WEBSITE', 'PLATFORM', 'HOMELAB', 'WEBSITE', 'AI'],
       names: [
         'Personal Portfolio',
         'Full-Stack To-Do List',
@@ -205,6 +210,8 @@ export const pageCopy = {
         'Shirley Semijoias',
         'OnyxStack',
         'Nextcloud on Docker (HomeLab)',
+        'Taekwondo School Website',
+        'A.R.A. — Adaptive Reasoning Assistant',
       ],
       descriptions: [
         'Professional website featuring projects, background, and opportunities, developed and published.',
@@ -213,9 +220,12 @@ export const pageCopy = {
         'Catalog and digital presence website for a jewelry brand, published on Vercel.',
         'Web platform built to showcase a software experience.',
         'Self-hosted containerized service with a persistent data volume and local network access.',
+        'Website for visitors of a real taekwondo school, with academy info, class schedules, and trial class registration via WhatsApp.',
+        'Adaptive reasoning assistant — a free, personal Brazilian AI, developed in a multidisciplinary team using Scrum and Git/GitHub practices.',
       ],
       viewGithub: 'View on GitHub',
       visitSite: 'Visit site',
+      currentSite: 'This site · you are here',
       architectureTitle: 'Purposeful architecture',
       architectureText:
         'Applications, orchestration, and infrastructure form a reliable foundation.',
@@ -367,7 +377,7 @@ export const pageCopy = {
     projects: {
       title: 'Proyectos',
       label: 'Proyectos y experiencia',
-      categories: ['PORTAFOLIO', 'FULL-STACK', 'FULL-STACK', 'SITIO WEB', 'PLATAFORMA', 'HOMELAB'],
+      categories: ['PORTAFOLIO', 'FULL-STACK', 'FULL-STACK', 'SITIO WEB', 'PLATAFORMA', 'HOMELAB', 'SITIO WEB', 'IA'],
       names: [
         'Portafolio Personal',
         'Lista de tareas Full Stack',
@@ -375,6 +385,8 @@ export const pageCopy = {
         'Shirley Semijoias',
         'OnyxStack',
         'Nextcloud en Docker (HomeLab)',
+        'Sitio Web para Escuela de Taekwondo',
+        'A.R.A. — Asistente de Razonamiento Adaptativo',
       ],
       descriptions: [
         'Sitio profesional con proyectos, trayectoria y oportunidades, desarrollado y publicado.',
@@ -383,9 +395,12 @@ export const pageCopy = {
         'Sitio de catálogo y presencia digital para una marca de joyería, publicado en Vercel.',
         'Plataforma web creada para presentar una experiencia de software.',
         'Servicio autoalojado en contenedor, con volumen para persistencia de datos y acceso por red local.',
+        'Sitio web para visitantes de una escuela real de taekwondo, con información sobre la academia, horarios y registro de clase de prueba por WhatsApp.',
+        'Asistente de razonamiento adaptativo — una IA brasileña gratuita y personal, desarrollada en un equipo multidisciplinario con prácticas de Scrum y Git/GitHub.',
       ],
       viewGithub: 'Ver en GitHub',
       visitSite: 'Visitar sitio',
+      currentSite: 'Este sitio · estás aquí',
       architectureTitle: 'Arquitectura con propósito',
       architectureText: 'Aplicaciones, orquestación e infraestructura forman una base confiable.',
       architectureMore: 'Conoce más',

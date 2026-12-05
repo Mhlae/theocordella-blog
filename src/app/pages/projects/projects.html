@@ -27,6 +27,9 @@
           </span>
           <span class="project-number">{{ (i + 1).toString().padStart(2, '0') }}</span>
           <span class="project-category">{{ copy().projects.categories[project.key] }}</span>
+          @if (project.currentSite) {
+            <span class="project-badge current-site">{{ copy().projects.currentSite }}</span>
+          }
         </div>
         <h2>{{ copy().projects.names[project.key] }}</h2>
         <p>{{ copy().projects.descriptions[project.key] }}</p>
